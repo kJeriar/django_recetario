@@ -1,0 +1,134 @@
+[
+  {
+    "model": "miapp.receta",
+    "pk": 1,
+    "fields": {
+      "nombre": "Pasta al Pesto",
+      "ingredientes": "200 g de pasta\n100 g de albahaca fresca\n50 g de piñones\n50 g de queso parmesano\n2 dientes de ajo\nAceite de oliva\nSal y pimienta",
+      "instrucciones": "1. Cocina la pasta.\n2. Tritura albahaca, piñones, ajo y parmesano.\n3. Agrega aceite de oliva.\n4. Mezcla con la pasta.",
+      "imagen": "recetas/pasta.jpeg",
+      "vegetariana": true,
+      "creado": "2025-10-01T10:00:00Z"
+    }
+  },
+  {
+    "model": "miapp.receta",
+    "pk": 2,
+    "fields": {
+      "nombre": "Tarta de Manzana",
+      "ingredientes": "200 g de harina\n100 g de mantequilla\n2 huevos\n100 g de azúcar\n3 manzanas\n1 sobre de levadura\nCanela",
+      "instrucciones": "1. Mezcla harina, mantequilla y huevos.\n2. Agrega azúcar y levadura.\n3. Corta manzanas en láminas.\n4. Hornea a 180°C por 40 minutos.",
+      "imagen": "recetas/tarta.jpeg",
+      "vegetariana": true,
+      "creado": "2025-10-02T12:00:00Z"
+    }
+  },
+  {
+    "model": "miapp.receta",
+    "pk": 3,
+    "fields": {
+      "nombre": "Pollo al Horno",
+      "ingredientes": "1 pollo\n2 limones\n4 dientes de ajo\nAceite de oliva\nSal, pimienta y hierbas",
+      "instrucciones": "1. Precalienta horno a 200°C.\n2. Marina pollo con limón, ajo, sal y hierbas.\n3. Hornea 75 minutos.",
+      "imagen": "",
+      "vegetariana": false,
+      "creado": "2025-10-03T15:00:00Z"
+    }
+  },
+  {
+    "model": "miapp.receta",
+    "pk": 4,
+    "fields": {
+      "nombre": "Completo Italiano",
+      "ingredientes": "1 pan de completo\n1 vienesa\nPalta molida\nTomate en cubos\nMayonesa",
+      "instrucciones": "1. Cocina la vienesa.\n2. Abre el pan y pon la vienesa.\n3. Agrega tomate, palta y mayonesa.\n4. Sirve inmediatamente.",
+      "imagen": "recetas/completo.jpeg",
+      "vegetariana": false,
+      "creado": "2025-10-04T12:00:00Z"
+    }
+  },
+  {
+    "model": "miapp.receta",
+    "pk": 5,
+    "fields": {
+      "nombre": "Cazuela de Pollo",
+      "ingredientes": "1 presa de pollo\n1 trozo de zapallo\n1 papa\n1 zanahoria\n1 choclo\nArroz, sal y condimentos",
+      "instrucciones": "1. Hierve pollo con sal.\n2. Agrega verduras y arroz.\n3. Cocina hasta que todo esté blando.\n4. Sirve caliente.",
+      "imagen": "recetas/cazuela.jpeg",
+      "vegetariana": false,
+      "creado": "2025-10-04T13:00:00Z"
+    }
+  },
+  {
+    "model": "miapp.receta",
+    "pk": 6,
+    "fields": {
+      "nombre": "Papas Fritas",
+      "ingredientes": "3 papas grandes\nAceite\nSal",
+      "instrucciones": "1. Pela y corta papas.\n2. Fríelas en aceite caliente.\n3. Retira y escurre.\n4. Agrega sal.",
+      "imagen": "recetas/papitas.jpeg",
+      "vegetariana": true,
+      "creado": "2025-10-04T14:00:00Z"
+    }
+  },
+  {
+    "model": "miapp.receta",
+    "pk": 7,
+    "fields": {
+      "nombre": "Helado Casero",
+      "ingredientes": "500 ml de crema\n200 g de leche condensada\n1 cdita de esencia de vainilla",
+      "instrucciones": "1. Bate crema hasta espesa.\n2. Agrega leche condensada y vainilla.\n3. Congela 6 horas.",
+      "imagen": "recetas/helado.jpeg",
+      "vegetariana": true,
+      "creado": "2025-10-04T15:00:00Z"
+    }
+  },
+  {
+    "model": "miapp.receta",
+    "pk": 8,
+    "fields": {
+      "nombre": "Empolvados",
+      "ingredientes": "300 g de harina\n100 g de manteca\n3 huevos\nAzúcar flor\nManjar para rellenar",
+      "instrucciones": "1. Haz una masa con harina, manteca y huevos.\n2. Forma galletitas y hornéalas.\n3. Rellena con manjar.\n4. Espolvorea azúcar flor.",
+      "imagen": "recetas/empolvados.jpeg",
+      "vegetariana": true,
+      "creado": "2025-10-04T16:00:00Z"
+    }
+  },
+  {
+    "model": "miapp.receta",
+    "pk": 9,
+    "fields": {
+      "nombre": "Ensalada Chilena",
+      "ingredientes": "2 tomates\n1 cebolla\nCilantro\nAceite\nSal",
+      "instrucciones": "1. Corta tomate en cubos.\n2. Corta cebolla en pluma y lava.\n3. Mezcla con cilantro, aceite y sal.",
+      "imagen": "recetas/ensalada_chilena.jpeg",
+      "vegetariana": true,
+      "creado": "2025-10-04T17:00:00Z"
+    }
+  },
+  {
+    "model": "miapp.receta",
+    "pk": 10,
+    "fields": {
+      "nombre": "Porotos Granados",
+      "ingredientes": "1 kg de porotos granados\n1 zapallo\n1 choclo desgranado\nAlbahaca\nSal y condimentos",
+      "instrucciones": "1. Hierve porotos.\n2. Agrega zapallo en cubos y choclo.\n3. Cocina hasta espeso.\n4. Añade albahaca al final.",
+      "imagen": "recetas/porotos.jpeg",
+      "vegetariana": true,
+      "creado": "2025-10-04T18:00:00Z"
+    }
+  },
+  {
+    "model": "miapp.receta",
+    "pk": 11,
+    "fields": {
+      "nombre": "Charquicán Vegetariano",
+      "ingredientes": "3 papas\n1 trozo de zapallo\n1 zanahoria\n1 choclo desgranado\nArvejas\nCebolla y condimentos",
+      "instrucciones": "1. Sofríe cebolla.\n2. Agrega papas, zapallo y verduras.\n3. Cocina hasta que todo esté blando.\n4. Pisa un poco y sirve caliente.",
+      "imagen": "",
+      "vegetariana": true,
+      "creado": "2025-10-04T19:00:00Z"
+    }
+  }
+]

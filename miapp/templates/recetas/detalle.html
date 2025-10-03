@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% block title %}{{ receta.nombre }}{% endblock %}
+{% block content %}
+{% if receta %}
+  <article class="row g-4">
+    <div class="col-md-5">
+      {% if receta.imagen %}
+      <img src="{{ receta.imagen.url }}" class="img-fluid rounded mb-3" alt="{{ receta.nombre }}">
+    {% else %}
+      <img src="{% static 'img/placeholder.jpeg' %}" class="img-fluid rounded mb-3" alt="Imagen no disponible">
+    {% endif %}
+    </div>
+    <div class="col-md-7">
+      <h1 class="h3">{{ receta.nombre }}</h1>
+      <h2 class="h5 mt-3">Ingredientes</h2>
+      <p style="white-space: pre-wrap;">{{ receta.ingredientes }}</p>
+      <h2 class="h5 mt-3">Preparación</h2>
+      <p style="white-space: pre-wrap;">{{ receta.instrucciones }}</p>
+      <a class="btn btn-secondary mt-3" href="{% url 'recetas' %}">Volver</a>
+    </div>
+  </article>
+{% else %}
+  <div class="alert alert-warning">La receta no existe.</div>
+{% endif %}
+{% endblock %}

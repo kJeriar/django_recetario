@@ -1,0 +1,6 @@
+{% extends "base.html" %}
+{% block title %}No encontrado (404){% endblock %}
+{% block content %}
+<h1 class="h4">La página que buscas no existe.</h1>
+<a href="{% url 'home' %}" class="btn btn-primary mt-3">Ir al inicio</a>
+{% endblock %}

@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block title %}Acerca de{% endblock %}
+{% block content %}
+  {% if alerta %}
+    <div class="alert alert-warning">{{ alerta }}</div>
+  {% endif %}
+  <h1 class="h3">{{ titulo_pagina }}</h1>
+  <p>Proyecto de ejemplo con Django + Bootstrap: navbar, jumbotron, footer, herencia de templates, manejo de estáticos y bloques dinámicos.</p>
+{% endblock %}

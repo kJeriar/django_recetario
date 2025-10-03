@@ -1,0 +1,46 @@
+{% extends "base.html" %}
+{% load static %}
+{% block title %}Recetas{% endblock %}
+{% block content %}
+<div class="d-flex align-items-center justify-content-between mb-3">
+  <h1 class="h3 mb-0">Recetas</h1>
+  <div>
+    <a href="{% url 'recetas' %}" class="btn btn-outline-secondary btn-sm">Todas</a>
+    <a href="{% url 'recetas' %}?vege=1" class="btn btn-outline-success btn-sm">Solo vegetarianas</a>
+  </div>
+</div>
+
+<div class="row row-cols-1 row-cols-md-3 g-3">
+  {% for r in recetas %}
+  <div class="col">
+    <div class="card h-100 shadow-sm">
+      {% if r.imagen %}
+        <img src="{{ r.imagen.url }}" class="card-img-top" alt="{{ r.nombre }}">
+      {% else %}
+        <img src="{% static 'img/placeholder.jpeg' %}" class="card-img-top" alt="Imagen no disponible">
+      {% endif %}
+      <div class="card-body">
+        <h5 class="card-title">{{ r.nombre }}</h5>
+        <p class="mb-2">
+          {% if r.vegetariana %}
+            <span class="badge text-bg-success">Vegetariana</span>
+          {% else %}
+            <span class="badge text-bg-secondary">No vegetariana</span>
+          {% endif %}
+        </p>
+        <a class="btn btn-primary btn-sm" href="{% url 'receta_detalle' r.pk %}">Ver receta</a>
+      </div>
+    </div>
+  </div>
+  {% empty %}
+    <p>No hay recetas disponibles.</p>
+  {% endfor %}
+</div>
+<div class="text-center mt-4">
+  <a
+    href="?{% if request.GET.vege %}vege={{ request.GET.vege }}&{% endif %}all=1"
+    class="btn btn-outline-primary"
+  >Ver todas las recetas</a>
+</div>
+{% endblock %}
+

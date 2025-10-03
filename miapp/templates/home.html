@@ -1,0 +1,36 @@
+{% extends "base.html" %}
+{% load static %}
+{% block title %}Inicio · Recetas{% endblock %}
+{% block content %}
+<div class="p-5 mb-4 bg-light rounded-3">
+  <div class="container py-5">
+    <h1 class="display-5 fw-bold">Bienvenida/o a Mi Recetario</h1>
+    <p class="col-lg-8 fs-5">Explora recetas fáciles y rápidas.</p>
+    <a class="btn btn-primary btn-lg" href="{% url 'recetas' %}">Ver recetas</a>
+  </div>
+</div>
+
+<h2 class="h4 mb-3">Últimas recetas</h2>
+<div class="row row-cols-1 row-cols-md-3 g-3">
+  {% for r in recetas %}
+  <div class="col">
+    <div class="card h-100">
+      {% if r.imagen %}
+      <img src="{{ r.imagen.url }}" class="card-img-top" alt="{{ r.nombre }}">
+    {% else %}
+      <img src="{% static 'img/placeholder.jpeg' %}" class="card-img-top" alt="Imagen no disponible">
+    {% endif %}
+      <div class="card-body">
+        <h5 class="card-title">{{ r.nombre }}</h5>
+        <a class="btn btn-outline-primary btn-sm" href="{% url 'receta_detalle' r.pk %}">Ver detalle</a>
+      </div>
+    </div>
+  </div>
+  {% empty %}
+    <p>No hay recetas todavía.</p>
+  {% endfor %}
+</div>
+<div class="text-center mt-4">
+  <a href="{% url 'recetas' %}" class="btn btn-outline-primary">Ver todas las recetas</a>
+</div>
+{% endblock %}
